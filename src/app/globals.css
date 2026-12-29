@@ -1,0 +1,10 @@
+:root {
+  --ink: #16201b; --soft: #586660; --line: #dbe2dd; --bg: #f4f7f5; --card: #ffffff;
+  --accent: #0b6b4c; --accent-dark: #084f38; --pick: #e2f1ea;
+  --panel: #10211a; --panel-soft: #9db8ab; --digits: #84f2bd;
+  --ok: #17803d; --bad: #b42318;
+}
+* { box-sizing: border-box; }
+body { margin: 0; height: 100dvh; display: flex; flex-direction: column; font: 16px/1.55 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; color: var(--ink); background: var(--bg); }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }

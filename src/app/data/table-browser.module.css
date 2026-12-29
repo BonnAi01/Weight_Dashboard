@@ -1,0 +1,40 @@
+.browser { flex: 1; min-height: 0; display: flex; flex-direction: column; font-size: 15px; }
+.browser button { font: inherit; color: inherit; cursor: pointer; }
+
+.browser header { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; padding: 16px 24px; background: #fff; border-bottom: 1px solid var(--line); }
+.browser h1 { margin: 0; font-size: 19px; font-weight: 600; display: flex; align-items: center; gap: 10px; }
+.browser h1::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: #a8b0bc; }
+.browser h1:global(.ok)::before { background: var(--ok); }
+.browser h1:global(.bad) { color: var(--bad); }
+.browser h1:global(.bad)::before { background: var(--bad); }
+.browser :global(.facts) { color: var(--soft); flex: 1; min-width: 200px; overflow-wrap: anywhere; }
+.browser :global(.check) { padding: 6px 14px; background: #fff; border: 1px solid #b9c1cc; border-radius: 6px; }
+.browser :global(.check):hover { background: var(--bg); }
+
+.browser main { flex: 1; min-height: 0; display: grid; grid-template-columns: 320px minmax(0, 1fr); }
+.browser nav { display: flex; flex-direction: column; min-height: 0; background: #fff; border-right: 1px solid var(--line); }
+.browser nav input { margin: 14px; padding: 8px 10px; font: inherit; border: 1px solid #b9c1cc; border-radius: 6px; }
+.browser :global(.list) { overflow-y: auto; padding: 0 8px 12px; }
+.browser :global(.list) button { width: 100%; display: flex; justify-content: space-between; gap: 12px; padding: 6px 8px; border: 0; border-radius: 5px; background: none; text-align: left; }
+.browser :global(.list) button:hover { background: var(--bg); }
+.browser :global(.list) button[aria-current="true"] { background: var(--pick); font-weight: 600; }
+.browser :global(.list) span:first-child { overflow-wrap: anywhere; }
+.browser :global(.list) span:last-child { color: var(--soft); font-weight: 400; font-variant-numeric: tabular-nums; }
+
+.browser section { display: flex; flex-direction: column; min-height: 0; padding: 18px 24px; }
+.browser h2 { margin: 0; font-size: 17px; font-weight: 600; overflow-wrap: anywhere; }
+.browser :global(.note) { margin: 2px 0 14px; color: var(--soft); }
+.browser :global(.note):global(.bad) { color: var(--bad); }
+.browser :global(.grid) { overflow: auto; background: #fff; border: 1px solid var(--line); border-radius: 6px; }
+.browser table { border-collapse: collapse; font-size: 13.5px; }
+.browser th, .browser td { padding: 6px 12px; text-align: left; white-space: nowrap; border-bottom: 1px solid var(--line); max-width: 340px; overflow: hidden; text-overflow: ellipsis; }
+.browser th { position: sticky; top: 0; background: #eef0f4; font-weight: 600; }
+.browser tbody tr:last-child td { border-bottom: 0; }
+.browser :global(.empty) { color: #6f7885; font-style: italic; }
+
+@media (max-width: 720px) {
+  .browser { height: auto; }
+  .browser main { display: block; }
+  .browser nav { border-right: 0; border-bottom: 1px solid var(--line); }
+  .browser :global(.list) { max-height: 260px; }
+}

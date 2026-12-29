@@ -1,0 +1,8 @@
+.bar { display: flex; align-items: center; gap: 28px; padding: 0 24px; min-height: 56px; background: var(--card); border-bottom: 1px solid var(--line); }
+.name { display: flex; align-items: center; gap: 10px; font-weight: 650; }
+.mark { width: 26px; height: 26px; color: var(--accent); }
+.links { display: flex; gap: 4px; align-self: stretch; }
+.links a { display: flex; align-items: center; padding: 0 12px; color: var(--soft); text-decoration: none; border-bottom: 2px solid transparent; }
+.links a:hover { color: var(--ink); }
+.links a[aria-current="page"] { color: var(--ink); font-weight: 600; border-color: var(--accent); }
+@media (max-width: 520px) { .bar { gap: 12px; padding: 0 14px; } .links a { padding: 0 8px; } }

@@ -1,0 +1,17 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+
+# Logs
+*.log
+
+# Next.js
+.next/
+next-env.d.ts
+*.tsbuildinfo
